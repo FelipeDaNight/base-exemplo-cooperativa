@@ -1,0 +1,17 @@
+# Base de exemplo: cooperativa
+
+Base de dados para praticar Power BI, com metas e resultados mensais de 2026 de uma cooperativa fictícia.
+
+## Sobre a autoria
+
+- **Dados:** são fictícios e foram gerados com ajuda de IA. Não representam nenhuma cooperativa, agência ou pessoa real.
+- **Dashboard:** o dashboard em Power BI criado a partir desta base foi montado manualmente por mim.
+
+## Conteúdo de `base-exemplo-cooperativa.xlsx`
+
+| Aba | Linhas | Colunas |
+|---|---|---|
+| `Vendas` | 300 | Data, Agencia, Cidade, Produto, Gerente, Meta, Realizado, Clientes_Novos |
+| `Agencias` | 5 | Agencia, Cidade, Gerente, Abertura |
+
+As duas abas se relacionam pela coluna `Agencia`.

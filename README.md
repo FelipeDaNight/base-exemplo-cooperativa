@@ -2,6 +2,12 @@
 
 Base de dados para praticar Power BI, com metas e resultados mensais de 2026 de uma cooperativa fictícia.
 
+## Dashboard
+
+![Dashboard de desempenho comercial no Power BI](dashboard.png)
+
+*Imagem com o filtro de produto em "Seguro".* Para explorar o dashboard, baixe o arquivo [`dashboard-de-desempenho-comercial-cooperativa.pbix`](dashboard-de-desempenho-comercial-cooperativa.pbix) e abra no Power BI Desktop.
+
 ## Sobre a autoria
 
 - **Dados:** são fictícios e foram gerados com ajuda de IA. Não representam nenhuma cooperativa, agência ou pessoa real.
